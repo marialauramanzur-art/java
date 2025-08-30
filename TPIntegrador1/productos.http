@@ -1,0 +1,29 @@
+### Crear un producto
+POST http://localhost:8080/productos
+Content-Type: application/json
+
+{
+  "nombre": "Producto de prueba",
+  "descripcion": "Descripción de prueba",
+  "precio": 100.0
+}
+
+### Obtener todos los productos
+GET http://localhost:8080/productos
+
+### Obtener producto por ID
+GET http://localhost:8080/productos/{{id}}
+
+### Actualizar producto
+PUT http://localhost:8080/productos/{{id}}
+Content-Type: application/json
+
+{
+  "nombre": "Producto actualizado",
+  "descripcion": "Descripción actualizada",
+  "precio": 150.0
+}
+
+### Eliminar producto
+DELETE http://localhost:8080/productos/{{id}}
+
